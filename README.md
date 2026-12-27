@@ -1,7 +1,7 @@
 # Motor Sentinel
 **Industrial motor digital twin & explainable condition monitoring**
 
-An engineering portfolio prototype that combines steady-state electrical motor modeling, vibration signal processing, fault diagnostics, reproducible verification and an interactive operator interface.
+An engineering prototype combining steady-state electrical motor modeling, vibration signal processing, fault diagnostics, reproducible verification and an interactive operator interface.
 
 ## Run locally
 Requires Node.js 20+; no third-party dependencies.
@@ -39,12 +39,5 @@ Run `npm test` for deterministic tests of energy conservation, detection logic, 
 ## Hardware integration roadmap
 A future low-voltage bench could acquire motor voltage/current via a suitable protected sensor, and vibration via an accelerometer connected to an ESP32. Characterize sampling and anti-alias filtering before comparing real measurements with simulated data. Validate against independently collected labeled healthy/fault measurements. Add isolated communication to a monitoring host. Do not use the prototype as a motor protection system or connect it to mains.
 
-## Interview discussion
-- Explain the current/torque and speed/back-EMF relationships.
-- Demonstrate the effect of load and the difference between electrical and vibration faults.
-- Discuss spectral leakage, acquisition aliasing and why synthetic benchmark accuracy is not field validation.
-- Propose a real hardware validation plan and independent test dataset.
-
 ## Scope
-Software prototype, developed with AI assistance; no physical motor, deployed industrial controller, PCB fabrication or field testing is claimed. Thresholds are illustrative, not certified. This is neither a safety-rated controller nor a predictive-maintenance product validated in service.
-
+AI-assisted software prototype; no physical motor, deployed industrial controller, PCB fabrication or field testing is claimed. Thresholds are illustrative, not certified. This is neither a safety-rated controller nor a predictive-maintenance product validated in service.
