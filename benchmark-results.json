@@ -1,0 +1,42 @@
+{
+  "count": 150,
+  "correct": 150,
+  "accuracy": 1,
+  "matrix": {
+    "healthy": {
+      "healthy": 30,
+      "imbalance": 0,
+      "bearing": 0,
+      "overload": 0,
+      "undervoltage": 0
+    },
+    "imbalance": {
+      "healthy": 0,
+      "imbalance": 30,
+      "bearing": 0,
+      "overload": 0,
+      "undervoltage": 0
+    },
+    "bearing": {
+      "healthy": 0,
+      "imbalance": 0,
+      "bearing": 30,
+      "overload": 0,
+      "undervoltage": 0
+    },
+    "overload": {
+      "healthy": 0,
+      "imbalance": 0,
+      "bearing": 0,
+      "overload": 30,
+      "undervoltage": 0
+    },
+    "undervoltage": {
+      "healthy": 0,
+      "imbalance": 0,
+      "bearing": 0,
+      "overload": 0,
+      "undervoltage": 30
+    }
+  }
+}

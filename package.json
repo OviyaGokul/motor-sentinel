@@ -1,0 +1,11 @@
+{
+  "name": "motor-sentinel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Industrial motor digital twin and condition monitoring lab",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "benchmark": "node benchmark.js"
+  }
+}
